@@ -1,5 +1,7 @@
 # MEI Orçamentos — site de divulgação
 
+link para acesso do site publicado: https://joaodacruzp.github.io/mei-orcamentos/
+
 Site de divulgação do aplicativo **MEI Orçamentos**, que ajuda microempreendedores a criar orçamentos e acompanhar receitas.
 
 > **Projeto didático.** Criado para fins educacionais e trabalho avaliativo. Números, depoimentos e promessas do site são **fictícios**,
