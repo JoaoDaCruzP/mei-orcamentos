@@ -476,7 +476,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .botao, .botao-loja, .cartao-recurso, .lista-menu a, .rodape-redes a { transition: box-shadow .2s, background .2s, color .2s, border-color .2s; }
 
 /* Botões de loja ainda indisponíveis */
-.botao-loja.desabilitado { opacity: 0.5; pointer-events: none; cursor: default; }
+.botao-loja.desabilitado { opacity: 0.5; cursor: not-allowed; }
 
 /* Mensagem do formulário */
 .cadastro-status { margin-top: 1rem; text-align: center; font-size: 0.9rem; font-weight: 600; min-height: 1.3em; }
@@ -525,3 +525,63 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .pagina-aviso h1 { font-size: 2rem; margin-bottom: 1rem; color: var(--primary); }
 .pagina-aviso h2 { font-size: 1.2rem; margin: 1.8rem 0 0.4rem; }
 .pagina-aviso a { color: var(--primary-light); font-weight: 600; }
+
+/* ===== Classes que substituem os antigos estilos embutidos no HTML ===== */
+
+/* Utilitários */
+.centralizado { text-align: center; }
+.cor-destaque { color: var(--accent); }
+.secao-titulo .cor-destaque { color: var(--accent); }
+.cor-primaria { color: var(--primary); }
+.icone-espaco { margin-right: 4px; }
+
+/* Subtítulos de seção */
+.secao-subtitulo.sub-centro { margin: 0 auto; }
+.secao-subtitulo.sub-centro-folga { margin: 0 auto 1rem; }
+.secao-subtitulo.sub-baixo { margin-bottom: 1.5rem; }
+.secao-titulo.titulo-menor { font-size: 2rem; }
+.bloco-passos { margin-top: 4rem; text-align: center; }
+
+/* Tela do celular (hero) */
+.celular-receita {
+    background: #fff; border-radius: 10px;
+    margin: 0.3rem 0.6rem; padding: 0.5rem 0.8rem;
+    display: flex; justify-content: space-between; align-items: center;
+    border: 1px solid #E5E7EB;
+}
+.celular-receita .receita-rotulo { color: #6B7280; font-size: 0.5rem; }
+.celular-receita .receita-valor { font-size: 0.7rem; color: #0F3B8C; }
+.celular-receita .receita-variacao { font-size: 0.65rem; color: #059669; font-weight: 700; }
+.celular-sincronizado {
+    flex: 1; display: flex; align-items: center; justify-content: center;
+    padding: 0.4rem;
+}
+.celular-selo {
+    background: rgba(15,59,140,0.08);
+    padding: 0.2rem 0.6rem; border-radius: 20px;
+    font-size: 0.55rem; color: #0F3B8C; font-weight: 600;
+}
+
+/* Cadastro */
+.cadastro-nota {
+    font-size: 0.75rem; color: rgba(255,255,255,0.45);
+    margin-top: 1rem; text-align: center;
+}
+.beneficios-titulo { font-size: 1.3rem; font-weight: 700; margin-bottom: 1rem; color: #fff; }
+
+/* Download */
+.selos-download { display: flex; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+.selo-download {
+    padding: 0.25rem 0.8rem; border-radius: 100px;
+    font-size: 0.8rem; font-weight: 600;
+}
+.selo-verde { background: #ECFDF5; color: #059669; }
+.selo-azul { background: #EFF6FF; color: #1E6FE8; }
+.selo-amarelo { background: #FFFBEB; color: #D99A00; }
+.lista-vantagens { list-style: none; margin-top: 1.8rem; }
+.vantagem-item { display: flex; align-items: center; gap: 0.6rem; padding: 0.45rem 0; }
+.vantagem-icone { color: var(--primary-light); font-size: 0.85rem; }
+.vantagem-texto { color: #6B7280; font-size: 0.9rem; }
+
+/* Página de aviso */
+.pagina-aviso .voltar { margin-top: 2rem; }
