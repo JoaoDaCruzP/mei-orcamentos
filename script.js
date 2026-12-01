@@ -1,11 +1,11 @@
 // MEIOrçamentos — formulário de DEMONSTRAÇÃO (nenhum dado é enviado ou armazenado)
 
 const form = document.getElementById("form-cadastro");
-const status = document.getElementById("cadastro-status");
+const areaStatus = document.getElementById("cadastro-status");
 
 function mostrar(msg, tipo) {
-    status.textContent = msg;
-    status.className = "cadastro-status " + tipo;
+    areaStatus.textContent = msg;
+    areaStatus.className = "cadastro-status " + tipo;
 }
 
 form.addEventListener("submit", (evento) => {
@@ -33,4 +33,13 @@ form.addEventListener("submit", (evento) => {
 
     form.reset();
     mostrar("✅ Demonstração concluída. Nenhum dado foi enviado ou armazenado.", "ok");
+});
+
+// Botões de loja ainda indisponíveis (Google Play e App Store):
+// não navegam; mostram o aviso que está no atributo data-aviso do próprio botão.
+document.querySelectorAll('a[aria-disabled="true"]').forEach((botao) => {
+    botao.addEventListener("click", (evento) => {
+        evento.preventDefault();
+        alert(botao.dataset.aviso);
+    });
 });
