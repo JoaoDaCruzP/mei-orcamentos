@@ -93,7 +93,7 @@
                         <span><span class="icone" aria-hidden="true">📶</span> <span class="icone" aria-hidden="true">📡</span> <span class="icone" aria-hidden="true">🔋</span></span>
                     </div>
                     <div class="celular-cabecalho">
-                        <span><span class="icone" aria-hidden="true" style="margin-right:4px;">🧾</span> MEIOrçamentos</span>
+                        <span><span class="icone icone-espaco" aria-hidden="true">🧾</span> MEIOrçamentos</span>
                         <span class="icone" aria-hidden="true">⋮</span>
                     </div>
                     <div class="celular-cartao">
@@ -118,12 +118,12 @@
                         <span class="valor">R$ 190</span>
                     </div>
                     <div class="celular-pontos"><span></span><span></span><span></span></div>
-                    <div style="background:#fff;border-radius:10px;margin:0.3rem 0.6rem;padding:0.5rem 0.8rem;display:flex;justify-content:space-between;align-items:center;border:1px solid #E5E7EB;">
-                        <div><small style="color:#6B7280;font-size:0.5rem;">Receita do mês</small><br><strong style="font-size:0.7rem;color:#0F3B8C;">R$ 4.280</strong></div>
-                        <span style="font-size:0.65rem;color:#059669;font-weight:700;">+12%</span>
+                    <div class="celular-receita">
+                        <div><small class="receita-rotulo">Receita do mês</small><br><strong class="receita-valor">R$ 4.280</strong></div>
+                        <span class="receita-variacao">+12%</span>
                     </div>
-                    <div style="flex:1;display:flex;align-items:center;justify-content:center;padding:0.4rem;">
-                        <span style="background:rgba(15,59,140,0.08);padding:0.2rem 0.6rem;border-radius:20px;font-size:0.55rem;color:#0F3B8C;font-weight:600;"><span class="icone" aria-hidden="true">✔</span> sincronizado</span>
+                    <div class="celular-sincronizado">
+                        <span class="celular-selo"><span class="icone" aria-hidden="true">✔</span> sincronizado</span>
                     </div>
                 </div>
                 <div class="celular-flutuante">
@@ -137,10 +137,10 @@
 <!-- ===== RECURSOS ===== -->
 <section id="recursos">
     <div class="secao-interna">
-        <div style="text-align:center;">
+        <div class="centralizado">
             <span class="secao-etiqueta"><span class="icone" aria-hidden="true">⭐</span> Funcionalidades</span>
             <h2 class="secao-titulo">Tudo que seu <span>negócio precisa</span></h2>
-            <p class="secao-subtitulo" style="margin:0 auto 1rem;">
+            <p class="secao-subtitulo sub-centro-folga">
                 Do orçamento ao controle financeiro — um app completo na palma da sua mão.
             </p>
         </div>
@@ -167,9 +167,9 @@
             </article>
         </div>
 
-        <div style="margin-top:4rem;text-align:center;">
+        <div class="bloco-passos">
             <span class="secao-etiqueta"><span class="icone" aria-hidden="true">→</span> Como funciona</span>
-            <h2 class="secao-titulo" style="font-size:2rem;">Comece em <span>3 passos</span></h2>
+            <h2 class="secao-titulo titulo-menor">Comece em <span>3 passos</span></h2>
         </div>
         <div class="linha-passos">
             <div class="passo-item">
@@ -194,10 +194,10 @@
 <!-- ===== CADASTRO ===== -->
 <section id="cadastro">
     <div class="secao-interna">
-        <div style="text-align:center;">
+        <div class="centralizado">
             <span class="secao-etiqueta"><span class="icone" aria-hidden="true">✏️</span> Cadastro</span>
-            <h2 class="secao-titulo">Entre para a <span style="color:var(--accent);">lista vip</span></h2>
-            <p class="secao-subtitulo" style="margin:0 auto;">
+            <h2 class="secao-titulo">Entre para a <span class="cor-destaque">lista vip</span></h2>
+            <p class="secao-subtitulo sub-centro">
                 Formulário ilustrativo: você pode preencher à vontade, mas nenhuma informação é enviada, coletada ou guardada.
             </p>
         </div>
@@ -229,14 +229,14 @@
                 <button type="submit" class="botao botao-primario botao-total" id="botao-cadastro">
                     <span class="icone" aria-hidden="true">📨</span> Quero acesso antecipado
                 </button>
-                <p style="font-size:0.75rem;color:rgba(255,255,255,0.45);margin-top:1rem;text-align:center;">
+                <p class="cadastro-nota">
                     <span class="icone" aria-hidden="true">🔒</span> Formulário de demonstração: nada é enviado nem armazenado.
                 </p>
                 <p id="cadastro-status" class="cadastro-status" role="status" aria-live="polite"></p>
             </form>
             <div class="cadastro-beneficios">
-                <h3 style="font-size:1.3rem;font-weight:700;margin-bottom:1rem;color:#fff;">
-                    <span class="icone" aria-hidden="true" style="color:var(--accent);">🎁</span> Ao se cadastrar você ganha:
+                <h3 class="beneficios-titulo">
+                    <span class="icone cor-destaque" aria-hidden="true">🎁</span> Ao se cadastrar você ganha:
                 </h3>
                 <ul>
                     <li><span class="icone" aria-hidden="true">✔</span> Acesso antecipado à versão premium</li>
@@ -253,40 +253,40 @@
 <!-- ===== DOWNLOAD APK ===== -->
 <section id="baixar">
     <div class="secao-interna">
-        <div style="text-align:center;">
+        <div class="centralizado">
             <span class="secao-etiqueta"><span class="icone" aria-hidden="true">📥</span> Download</span>
             <h2 class="secao-titulo">Baixe o <span>MEIOrçamentos</span></h2>
-            <p class="secao-subtitulo" style="margin:0 auto;">
+            <p class="secao-subtitulo sub-centro">
                 Disponível para Android. Escaneie o QR Code ou clique no botão para baixar o APK diretamente.
             </p>
         </div>
         <div class="download-grade">
             <div class="download-informacoes">
-                <div style="display:flex;gap:0.8rem;flex-wrap:wrap;margin-bottom:1.5rem;">
-                    <span style="background:#ECFDF5;color:#059669;padding:0.25rem 0.8rem;border-radius:100px;font-size:0.8rem;font-weight:600;"><span class="icone" aria-hidden="true">✔</span> 100% gratuito</span>
-                    <span style="background:#EFF6FF;color:#1E6FE8;padding:0.25rem 0.8rem;border-radius:100px;font-size:0.8rem;font-weight:600;"><span class="icone" aria-hidden="true">🧪</span> Versão de testes</span>
-                    <span style="background:#FFFBEB;color:#D99A00;padding:0.25rem 0.8rem;border-radius:100px;font-size:0.8rem;font-weight:600;"><span class="icone" aria-hidden="true">⚡</span> 4.8 MB</span>
+                <div class="selos-download">
+                    <span class="selo-download selo-verde"><span class="icone" aria-hidden="true">✔</span> 100% gratuito</span>
+                    <span class="selo-download selo-azul"><span class="icone" aria-hidden="true">🧪</span> Versão de testes</span>
+                    <span class="selo-download selo-amarelo"><span class="icone" aria-hidden="true">⚡</span> 4.4 MB</span>
                 </div>
-                <p class="secao-subtitulo" style="margin-bottom:1.5rem;">
+                <p class="secao-subtitulo sub-baixo">
                     Versão 1.0.2 — compatível com Android 7.0+. Instalação simples e rápida,
                     sem necessidade de cadastro para testar.
                 </p>
                 <div class="download-lojas">
-                    <a href="#" class="botao-loja android desabilitado" id="botao-baixar-android" aria-disabled="true" tabindex="-1">
+                    <a href="#" class="botao-loja android desabilitado" id="botao-baixar-android" aria-disabled="true" data-aviso="📱 O app ainda não está disponível no Google Play.">
                         <span class="icone" aria-hidden="true">🤖</span>
                         <span>
                             <small>Em breve no</small>
                             <strong>Google Play</strong>
                         </span>
                     </a>
-                    <a href="https://github.com/SEU_USUARIO/SEU_REPO/releases/latest/download/MEIOrcamentos-v1.0.2.apk" class="botao-loja direto" id="botao-baixar-apk" rel="noopener">
+                    <a href="https://github.com/JoaoDaCruzP/mei-orcamentos/releases/latest/download/MEIOrcamentos-v1.0.2.apk.apk" class="botao-loja direto" id="botao-baixar-apk" rel="noopener">
                         <span class="icone" aria-hidden="true">📦</span>
                         <span>
                             <small>Baixar diretamente</small>
                             <strong>APK v1.0.2</strong>
                         </span>
                     </a>
-                    <a href="#" class="botao-loja ios desabilitado" id="botao-baixar-ios" aria-disabled="true" tabindex="-1">
+                    <a href="#" class="botao-loja ios desabilitado" id="botao-baixar-ios" aria-disabled="true" data-aviso="🍏 A versão para iOS estará disponível em breve!">
                         <span class="icone" aria-hidden="true">🍎</span>
                         <span>
                             <small>Em breve</small>
@@ -295,18 +295,18 @@
                     </a>
                 </div>
                 <p class="aviso-instalacao"><strong>Como instalar:</strong> este é um APK de testes. Ao abrir o arquivo, o Android pode pedir para permitir "Instalar apps desconhecidos" para o seu navegador. É normal nesta versão.</p>
-                <ul style="list-style:none;margin-top:1.8rem;">
-                    <li style="display:flex;align-items:center;gap:0.6rem;padding:0.45rem 0;">
-                        <span class="icone" aria-hidden="true" style="color:var(--primary-light);font-size:0.85rem;">✔</span>
-                        <span style="color:#6B7280;font-size:0.9rem;">Instalação offline — não precisa de internet para usar</span>
+                <ul class="lista-vantagens">
+                    <li class="vantagem-item">
+                        <span class="icone vantagem-icone" aria-hidden="true">✔</span>
+                        <span class="vantagem-texto">Instalação offline — não precisa de internet para usar</span>
                     </li>
-                    <li style="display:flex;align-items:center;gap:0.6rem;padding:0.45rem 0;">
-                        <span class="icone" aria-hidden="true" style="color:var(--primary-light);font-size:0.85rem;">✔</span>
-                        <span style="color:#6B7280;font-size:0.9rem;">Dados salvos no seu celular — 100% privacidade</span>
+                    <li class="vantagem-item">
+                        <span class="icone vantagem-icone" aria-hidden="true">✔</span>
+                        <span class="vantagem-texto">Dados salvos no seu celular — 100% privacidade</span>
                     </li>
-                    <li style="display:flex;align-items:center;gap:0.6rem;padding:0.45rem 0;">
-                        <span class="icone" aria-hidden="true" style="color:var(--primary-light);font-size:0.85rem;">✔</span>
-                        <span style="color:#6B7280;font-size:0.9rem;">Atualizações gratuitas vitalícias</span>
+                    <li class="vantagem-item">
+                        <span class="icone vantagem-icone" aria-hidden="true">✔</span>
+                        <span class="vantagem-texto">Atualizações gratuitas vitalícias</span>
                     </li>
                 </ul>
             </div>
@@ -315,7 +315,7 @@
                     <!-- Quando tiverem o QR Code real, troque a div abaixo por:
                          <img src="qr-code.png" alt="QR Code para baixar o MEIOrçamentos" width="180" height="180"> -->
                     <div class="qrcode-vazio">QR Code<br>em breve</div>
-                    <p><span class="icone" aria-hidden="true" style="color:var(--primary);">📱</span> Escaneie para baixar</p>
+                    <p><span class="icone cor-primaria" aria-hidden="true">📱</span> Escaneie para baixar</p>
                     <small>ou clique no botão APK</small>
                 </div>
             </div>
@@ -388,6 +388,6 @@
     </div>
 </footer>
 
-<script type="module" src="script.js"></script>
+<script src="script.js" defer></script>
 </body>
 </html>
